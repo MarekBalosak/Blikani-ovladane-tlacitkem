@@ -2,10 +2,8 @@
 
 ## Účel/Zadání/Funkce
 
-* parní mlátička s elektronickým vstřikováním
-    * pára
-    * píst
-    * mikroprocesor
+* blikají led
+* tlačítkem ovládáme která ledka bliká a rychlost blikání
 
 
 ## Schéma zapojení
@@ -14,21 +12,15 @@
 
 ## Popis funkce
 
-1. ono se to
-2. samo se to
+1. mačkáním jednoho tlačítka na db měníme kterou led ovládáme
+2. druhým tlačítkem zvýšení rychlosti blikání
+3. třetí tlačítko snižuje rychlost blikání
 
 ## ToDo
 
-* ještě chybí tamto
+* ještě uplně nefunguje správně, zatím je ve vývoji
+* pochopit kód
 
 ## Zhodnocení
 
-Na tomto projektu jsem se naučíl jedno a druhé a došlo mi jak funguje třetí.
-Zlepšil jsem se v tamtom.
-
-Svou práci bych ohodnotil chvalitebně, protože jsem nepracoval úplně samostatně,
-ale vše jsem implementoval a prozkoumal.
-
-Svou práci bych ohodnotil výborně. Nepracoval jsem sice samostatně,
-ale nakonec jsem hotový projekt smazal a vytvořil ho celý znovu sám.
 # Blikani-ovladane-tlacitkem
